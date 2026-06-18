@@ -216,7 +216,7 @@ export default function AiToolsPanel({ project, version, company }: Props) {
       totalAmount: version.result.total,
       status: project.status,
       daysSinceSent: daysSince(project.updatedAt),
-      companyName: company.companyName || 'Contractor AI Pro',
+      companyName: company.companyName || 'NEXUSLABS',
       companyPhone: company.phone || '',
     });
   }
