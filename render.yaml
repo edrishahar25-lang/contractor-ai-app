@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: contractor-ai-pro
+    name: nexuslabs
     runtime: node
     buildCommand: npm run build:all
     startCommand: npm run start

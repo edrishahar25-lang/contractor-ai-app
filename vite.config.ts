@@ -9,8 +9,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'Contractor AI Pro',
-        short_name: 'Contractor AI',
+        name: 'NEXUSLABS',
+        short_name: 'NEXUSLABS',
         description: 'מערכת הצעות מחיר חכמה לקבלני בניין',
         theme_color: '#04101f',
         background_color: '#04101f',

@@ -70,7 +70,7 @@ export default function AppLayout() {
           </div>
           <div className="text-right">
             <div className="text-slate-800 font-extrabold text-sm leading-tight tracking-wide">
-              Contractor
+              NEXUSLABS
             </div>
             <div
               className="text-xs font-bold tracking-widest uppercase"
@@ -164,7 +164,7 @@ export default function AppLayout() {
             >
               <HardHat size={16} className="text-white" />
             </div>
-            <span className="text-slate-800 font-extrabold text-sm">Contractor AI Pro</span>
+            <span className="text-slate-800 font-extrabold text-sm">NEXUSLABS</span>
           </div>
           <button
             onClick={() => setDrawerOpen(false)}
@@ -234,7 +234,7 @@ export default function AppLayout() {
             >
               <HardHat size={14} className="text-white" />
             </div>
-            <span className="text-slate-800 font-bold text-sm">Contractor AI Pro</span>
+            <span className="text-slate-800 font-bold text-sm">NEXUSLABS</span>
           </div>
           <div className="w-9" />
         </header>

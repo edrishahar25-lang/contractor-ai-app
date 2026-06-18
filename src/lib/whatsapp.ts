@@ -31,7 +31,7 @@ export function buildWhatsAppMessage(
     `תוקף ההצעה: ${expiresAt}`,
     '',
     'לפרטים:',
-    company.companyName || 'Contractor AI Pro',
+    company.companyName || 'NEXUSLABS',
     company.phone || '',
   ].filter((l) => l !== null && (l !== '' || true));
 
